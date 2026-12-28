@@ -1,4 +1,4 @@
-<a href="https://kouspace.com/"><img src="gorseller/kapak.webp" width="100%" alt="KOUSpace, Kocaeli Üniversitesi Roket Takımı. HACIYATMAZ soğuk gazla fren yapıp piste iniyor."></a>
+<a href="https://kouspace.com/"><img src="gorseller/kapak.webp" width="100%" alt="KOUSpace, Kocaeli Üniversitesi Roket Takımı. Gökyüzüne hükmetmeye hazır mısın? HACIYATMAZ soğuk gazla fren yapıp piste iniyor."></a>
 
 <p align="center">
 <a href="https://kouspace.com/"><img src="gorseller/dugme-site.png" height="42" alt="kouspace.com"></a>

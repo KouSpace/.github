@@ -1,62 +1,113 @@
-#                         🚀 Kocaeli University Space Community 🚀
+# 🚀 KOUSpace
 
-![apply-banner](https://github.com/KouSpace/.github/assets/99260593/3c7e436d-defb-4234-b60a-d2b5e127a2ec)
+![KOUSpace Uzay ve Havacılık Topluluğu](https://github.com/KouSpace/.github/assets/99260593/3c7e436d-defb-4234-b60a-d2b5e127a2ec)
 
-Place for people who dedicated themself to space and technology ...
+Kocaeli Üniversitesi roket takımıyız. 2019'dan beri 12 roketle TEKNOFEST'e katıldık.
 
+*We are the rocket team of Kocaeli University, Türkiye. We design and build sounding rockets and rockets that land on their legs.*
 
-* [Biz Kimiz?](#biz-kimiz?)
-   * [Dikey İnişli Roket Yarışması](#Dikey-İnişli-Roket-Yarışması)
-      * [Magirus](#magirus---2023)
-   * [Orta İrtifa Roket Yarışması](#Orta-İrtifa-Roket-Yarışması)
-      * [Pusula](#pusula---2023)
-      * [Yankı](#yankı---2022)
-      * [Airbender](#airbender---2021)
-      * [Yadigar](#yadigar---2021)
-      * [Şafak](#şafak---2020)
-    
-## Biz Kimiz?
+**[Web sitemiz](https://kouspace.com/)** · **[Takıma katıl](https://kouspace.com/katil.html)** · **[Sponsor ol](https://kouspace.com/sponsor.html)** · **[Instagram](https://www.instagram.com/kouspace/)** · **[LinkedIn](https://www.linkedin.com/in/kouspace/)**
 
-2019 yılında farklı mühendislik disiplinlerden birkaç uzay ve havacılık meraklısı arkadaşın kurduğu bir takımız. Amacımız ülkemizde ve dünyada yapılan uzay ve havacılıkla ilgili çalışmalara katkı sağlamak ve özellikle bu alanlarda yeni teknolojiler geliştirmektir. Bu amaç için 2019'dan beri yoğun bir tempoyla çalışmalarımıza devam ediyoruz.
+## Biz kimiz?
 
- Takımımızı geçtiğimiz yıllarda MBK KOUSPACE, MBK EAGLES ve MBK KUZGUN adlı takımlarımız; ŞAFAK, AIRBENDER, YADİGAR, FIREBENDER , YANKI, PUSULA ve MAGIRUS roketlerimiz ile başarılı bir şekilde temsil etmiş olup çeşitli dereceler elde etmişlerdir
+Takımı 2019'da farklı mühendislik bölümlerinden birkaç uzay ve havacılık meraklısı arkadaş kurdu. Kompozit gövdeyi elimizle sarıyor, paraşütü kendimiz dikiyor, uçuş kartlarını kendimiz tasarlıyoruz.
 
-Sadece derece odaklı bir takım olmayıp kendimizi ve çevremizdekileri en çok nasıl geliştirebiliriz diye düşünen bir takımız. Gittiğimiz köy okulunda gönüllü olarak çocuklara robotik kodlama eğitimi vermekte, yaptığımız teknik gezilerle yeni çalışma alanları görme, sosyal sorumluluk projeleriyle ilgilenme, TÜBİTAK ve PLANS gibi yerlere geliştirebileceğimiz projeler yazma, Model Roket ve birçok etkinliğe katılıp kendimizi tanıtmak gibi birçok alanla ilgilenmekteyiz.
+Yalnızca derece odaklı bir takım değiliz. Bir köy okulunda gönüllü robotik kodlama eğitimi verdik, kendi tasarladığımız model roketlerle şenliklere katıldık. Teknik gezilere gidiyor, sosyal sorumluluk projelerinde yer alıyoruz.
 
-Şu an ise biri orta irtifa, biri dikey inişli olmak üzere iki roket üzerine çalışıyoruz. Sahip olduğumuz tutku ve azim ile çalışmalarımıza devam ederek bu alanda başarılı işler yapmaya devam edeceğiz.
+## Dikey inişli roketler
 
+Soğuk gazla fren yapıp ayaklarının üstüne inen roketler. Bu işe 2022'de başladık, 2023'te MAGIRUS'la ilk inişimizi yaptık.
 
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://kouspace.com/roket-haciyatmaz.html"><img src="https://kouspace.com/assets/images/rockets/haciyatmaz-3b.jpg" alt="HACIYATMAZ roketi" height="220"></a><br>
+<b><a href="https://kouspace.com/roket-haciyatmaz.html">HACIYATMAZ</a></b><br>2026 · 4.
+</td>
+<td align="center" width="50%">
+<a href="https://kouspace.com/roket-tuna.html"><img src="https://kouspace.com/assets/images/rockets/tuna-foto.jpg" alt="TUNA roketi" height="220"></a><br>
+<b><a href="https://kouspace.com/roket-tuna.html">TUNA</a></b><br>2025 · 4.
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://kouspace.com/roket-sancak.html"><img src="https://kouspace.com/assets/images/rockets/sancak-foto.jpg" alt="SANCAK roketi" height="220"></a><br>
+<b><a href="https://kouspace.com/roket-sancak.html">SANCAK</a></b><br>2024 · 10.
+</td>
+<td align="center" width="50%">
+<a href="https://kouspace.com/roket-magirus.html"><img src="https://kouspace.com/assets/images/rockets/magirus-foto.jpg" alt="MAGIRUS roketi" height="220"></a><br>
+<b><a href="https://kouspace.com/roket-magirus.html">MAGIRUS</a></b><br>2023 · 6.
+</td>
+</tr>
+</table>
 
-## Dikey İnişli Roket Yarışması
-Dikey İnişli Roket
-## Magirus - 2023
-![Magirus](https://github.com/KouSpace/.github/assets/99260593/dfb39c3d-586e-4379-98ab-0e4772bd5caa)
+## Orta irtifa roketleri
 
-## Orta İrtifa Roket Yarışması
-10.000feet Menzilli Sonda Roketi
-## Pusula - 2023
-![pusula png](https://github.com/KouSpace/.github/assets/99260593/97fd65cf-8ba1-4035-b166-592dd63930c6)
+Yaklaşık 3 kilometre (10.000 feet) irtifa için tasarlanan roketler. Zirvede faydalı yükü bırakıyor, ikisi de paraşütle iniyor.
 
-## Yankı - 2022
-![Yanki](https://github.com/KouSpace/.github/assets/99260593/a34edd48-8969-4c2d-a898-4bf6747b3bca)
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://kouspace.com/roket-altay.html"><img src="https://kouspace.com/assets/images/rockets/altay.webp" alt="ALTAY roketi" width="100%"></a><br>
+<b><a href="https://kouspace.com/roket-altay.html">ALTAY</a></b><br>2025 · 7.
+</td>
+<td align="center" width="50%">
+<a href="https://kouspace.com/roket-yolcu.html"><img src="https://kouspace.com/assets/images/rockets/yolcu.webp" alt="YOLCU roketi" width="100%"></a><br>
+<b><a href="https://kouspace.com/roket-yolcu.html">YOLCU</a></b><br>2024 · Finalist
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://kouspace.com/roket-pusula.html"><img src="https://kouspace.com/assets/images/rockets/pusula.webp" alt="PUSULA roketi" width="100%"></a><br>
+<b><a href="https://kouspace.com/roket-pusula.html">PUSULA</a></b><br>2023 · 5.
+</td>
+<td align="center" width="50%">
+<a href="https://kouspace.com/roket-yanki.html"><img src="https://kouspace.com/assets/images/rockets/yanki.webp" alt="YANKI roketi" width="100%"></a><br>
+<b><a href="https://kouspace.com/roket-yanki.html">YANKI</a></b><br>2022 · Finalist
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://kouspace.com/roket-firebender.html"><img src="https://kouspace.com/assets/images/rockets/firebender.webp" alt="FIREBENDER roketi" width="100%"></a><br>
+<b><a href="https://kouspace.com/roket-firebender.html">FIREBENDER</a></b><br>2022 · Finalist
+</td>
+<td align="center" width="50%">
+<a href="https://kouspace.com/roket-airbender.html"><img src="https://kouspace.com/assets/images/rockets/airbender.webp" alt="AIRBENDER roketi" width="100%"></a><br>
+<b><a href="https://kouspace.com/roket-airbender.html">AIRBENDER</a></b><br>2021 · 4.
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://kouspace.com/roket-yadigar.html"><img src="https://kouspace.com/assets/images/rockets/yadigar.webp" alt="YADİGAR roketi" width="100%"></a><br>
+<b><a href="https://kouspace.com/roket-yadigar.html">YADİGAR</a></b><br>2021 · Finalist
+</td>
+<td align="center" width="50%">
+<a href="https://kouspace.com/roket-safak.html"><img src="https://kouspace.com/assets/images/rockets/video/safak-poster.jpg" alt="ŞAFAK roketi" width="100%"></a><br>
+<b><a href="https://kouspace.com/roket-safak.html">ŞAFAK</a></b><br>2020 · Finalist
+</td>
+</tr>
+</table>
+
+Yılların yanındaki dereceler TEKNOFEST sonuçlarıdır. Ölçüler ve teknik detaylar için roketin adına tıkla.
+
+## Videolar
+
+### YANKI, 2022
 
 https://github.com/KouSpace/.github/assets/99260593/6dc2d431-7ca4-41ef-8a76-36af134d31ad
 
-## Airbender - 2021
-
-![airbender](https://github.com/KouSpace/.github/assets/99260593/265d4818-74b7-4816-91ad-47580a5d3661)
+### AIRBENDER, 2021
 
 https://github.com/KouSpace/.github/assets/99260593/5dfbde96-04cc-46d7-b120-8f3726142d22
 
-## Yadigar - 2021
-
-![yadigar](https://github.com/KouSpace/.github/assets/99260593/18fa95c7-ab2b-4c57-b349-66332281df3b)
+### YADİGAR, 2021
 
 https://github.com/KouSpace/.github/assets/99260593/b9b2898e-0ab9-4c59-943d-09a3f9c90ee1
 
-## Şafak - 2020
-
-![safak](https://github.com/KouSpace/.github/assets/99260593/fb5f123c-5c77-4f45-8875-2eb0f97f3601)
+### ŞAFAK, 2020
 
 https://github.com/KouSpace/.github/assets/99260593/fed13e6d-14ad-488e-8b9b-46a4801c5875
 
+## İletişim
+
+[kouspace.rocket@gmail.com](mailto:kouspace.rocket@gmail.com)

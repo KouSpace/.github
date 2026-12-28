@@ -8,6 +8,14 @@
 
 <img src="gorseller/sayilar.png" width="100%" alt="12 roket, 7 TEKNOFEST derecesi, en iyi derecemiz 3 kez dördüncülük, kuruluş 2019">
 
+## Biz kimiz?
+
+Takımı 2019'da farklı mühendislik bölümlerinden birkaç uzay ve havacılık meraklısı arkadaş kurdu. Kompozit gövdeyi elimizle sarıyor, paraşütü kendimiz dikiyor, uçuş kartlarını kendimiz tasarlıyoruz.
+
+Yalnızca derece odaklı bir takım değiliz. Bir köy okulunda gönüllü robotik kodlama eğitimi verdik, kendi tasarladığımız model roketlerle şenliklere katıldık.
+
+*We are the rocket team of Kocaeli University, Türkiye. We build rockets that fly, and rockets that land on their legs.*
+
 ## Ayaklarının üstüne inenler
 
 Soğuk gazla fren yapıp piste inen roketler. Bu işe 2022'de başladık, 2023'te MAGIRUS'la ilk inişimizi yaptık.
@@ -35,16 +43,6 @@ Yaklaşık 3 kilometre irtifa için tasarlanan roketler. Zirvede faydalı yükü
 </p>
 
 <p align="center"><sub>Teknik detaylar için rokete tıkla.</sub></p>
-
-## Biz kimiz?
-
-![KOUSpace Uzay ve Havacılık Topluluğu](https://github.com/KouSpace/.github/assets/99260593/3c7e436d-defb-4234-b60a-d2b5e127a2ec)
-
-2019'da farklı mühendislik bölümlerinden birkaç uzay ve havacılık meraklısı arkadaş kurdu. Kompozit gövdeyi elimizle sarıyor, paraşütü kendimiz dikiyor, uçuş kartlarını kendimiz tasarlıyoruz.
-
-Yalnızca derece odaklı bir takım değiliz. Bir köy okulunda gönüllü robotik kodlama eğitimi verdik, kendi tasarladığımız model roketlerle şenliklere katıldık.
-
-*We are the rocket team of Kocaeli University, Türkiye. We build rockets that fly, and rockets that land on their legs.*
 
 <details>
 <summary><b>Eski roketlerimizin videoları</b></summary>
